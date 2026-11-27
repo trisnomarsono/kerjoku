@@ -3,7 +3,7 @@
         {
             "on_off_ads": "on",
             "banner_type": "admob",
-            "inters_type": "off",
+            "inters_type": "admob",
             "admob_banner": "ca-app-pub-5266750289843731/6363484288",
             "admob_inters": "ca-app-pub-5266750289843731/5653037844"
         }
