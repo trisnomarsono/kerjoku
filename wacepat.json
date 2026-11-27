@@ -2,10 +2,10 @@
     "Ads": [
         {
             "on_off_ads": "on",
-            "banner_type": "off",
-            "inters_type": "admob",
-            "admob_banner": "ca-app-pub-3940256099942544/9214589741",
-            "admob_inters": "ca-app-pub-3940256099942544/1033173712"
+            "banner_type": "admob",
+            "inters_type": "off",
+            "admob_banner": "ca-app-pub-5266750289843731/6363484288",
+            "admob_inters": "ca-app-pub-5266750289843731/5653037844"
         }
     ]
 }
