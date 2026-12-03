@@ -1,11 +1,11 @@
 {
     "Ads": [
         {
-            "on_off_ads": "off",
+            "on_off_ads": "on",
             "banner_type": "admob",
             "inters_type": "admob",
-            "admob_banner": "ca-app-pub-3940256099942544/9214589741",
-            "admob_inters": "ca-app-pub-3940256099942544/1033173712"
+            "admob_banner": "ca-app-pub-5266750289843731/3156269962",
+            "admob_inters": "ca-app-pub-5266750289843731/8352756326"
         }
     ]
 }
